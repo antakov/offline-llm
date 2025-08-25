@@ -1,0 +1,46 @@
+@use "../styles/tokens" as *;
+
+.wrapper {
+  display: grid;
+  gap: 12px;
+}
+
+.board {
+  @include card;
+  min-height: 360px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #0f172a;
+  color: var(--text);
+  outline: none;
+
+  &:focus { border-color: var(--primary); }
+}
+
+.button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+
+  &:disabled { opacity: .6; cursor: not-allowed; }
+}
+
+.hint { color: var(--text-muted); }
+.status { color: var(--text-muted); font-size: 14px; }
